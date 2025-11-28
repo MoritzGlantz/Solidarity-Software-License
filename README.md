@@ -1,0 +1,1 @@
+# Solidarity-Software-License
